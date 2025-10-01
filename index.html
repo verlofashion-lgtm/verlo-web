@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VERLO — Fashion & Lifestyle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <div class="brand">
+        <img src="logo.jpg" alt="VERLO logo" class="logo">
+      </div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#pods">Zero-Touch Pods</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn-cta" href="#contact">Get in touch</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home" aria-label="VERLO hero">
+      <div class="hero-content">
+        <h1>VERLO — Fashion & Lifestyle</h1>
+        <p class="tagline">AI + AR powered zero-touch trial rooms. Try. Fit. Personalize — instantly.</p>
+        <p class="lead">Bringing the future of retail to India: contactless, accurate sizing, and instant customization.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#pods">Learn more</a>
+          <a class="btn-outline" href="#contact">Request Demo</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="logo.jpg" alt="VERLO preview">
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>About VERLO</h2>
+      <p>VERLO is a fashion-tech brand pioneering Zero-Touch Fashion Pods — smart trial rooms with AR mirrors and AI size recommendations. Our goal is to remove friction from shopping while offering a personalized, hygienic experience.</p>
+      <ul class="features">
+        <li><strong>Contactless try-on:</strong> AR mirrors that overlay garments.</li>
+        <li><strong>AI fit recommendations:</strong> Accurate size & style suggestions.</li>
+        <li><strong>Instant customization:</strong> Tailoring options & finishes on demand.</li>
+      </ul>
+    </section>
+
+    <section id="pods" class="pods container">
+      <h2>Zero-Touch Fashion Pods</h2>
+      <div class="pods-grid">
+        <article class="pod">
+          <h3>Smart Mirror</h3>
+          <p>Try outfits without touching garments — high-fidelity AR previews and fabric simulation.</p>
+        </article>
+        <article class="pod">
+          <h3>Precision Fit</h3>
+          <p>Body scanning for exact fit suggestions and size confidence.</p>
+        </article>
+        <article class="pod">
+          <h3>Instant Personalization</h3>
+          <p>Change lengths, add embroidery, or request tailoring at the touch of a screen.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact & Demo</h2>
+      <p>Interested in a demo or partnership? Reach out and we'll get back to you.</p>
+      <div class="contact-grid">
+        <form class="contact-form" onsubmit="handleForm(event)">
+          <label>
+            Name
+            <input type="text" id="name" required placeholder="Your name">
+          </label>
+          <label>
+            Email
+            <input type="email" id="email" required placeholder="you@domain.com">
+          </label>
+          <label>
+            Message
+            <textarea id="message" required placeholder="Tell us about your interest"></textarea>
+          </label>
+          <button class="btn-primary" type="submit">Send message</button>
+          <p class="note">This form is client-side only. It opens your email client to send a message.</p>
+        </form>
+        <div class="contact-info">
+          <h3>Quick contact</h3>
+          <p>Email: <a href="mailto:hello@verlo.com">hello@verlo.com</a></p>
+          <p>Phone: +91 70000 00000</p>
+          <p>Location: Murshidabad, West Bengal, India</p>
+          <h4>Follow</h4>
+          <p>
+            <a href="#" aria-label="Instagram">Instagram</a> ·
+            <a href="#" aria-label="LinkedIn">LinkedIn</a> ·
+            <a href="#" aria-label="Twitter">Twitter</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 VERLO Fashion & Lifestyle — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
